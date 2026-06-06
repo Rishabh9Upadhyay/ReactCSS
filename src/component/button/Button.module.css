@@ -1,0 +1,8 @@
+.btn{
+  background-color: darkmagenta;
+  width: fit-content;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: wheat;
+  margin: 5px;
+}
